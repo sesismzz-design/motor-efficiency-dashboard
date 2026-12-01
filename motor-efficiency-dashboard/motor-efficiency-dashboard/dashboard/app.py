@@ -22,6 +22,35 @@ from numerik import validasi as va
 
 st.set_page_config(page_title="MotorEfficiency Dashboard", page_icon="⚙️", layout="wide")
 
+st.markdown("""
+<style>
+[data-testid="stSidebar"] {
+    background: linear-gradient(180deg, #0E1A2B 0%, #17406B 100%);
+}
+[data-testid="stSidebar"] * { color: #F3EFE6 !important; }
+
+h1 {
+    background: linear-gradient(90deg, #0F9D8F, #F5A524);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    font-weight: 800;
+}
+h2, h3 { color: #17406B; }
+
+[data-testid="stMetric"] {
+    background: #FFFFFF;
+    border-radius: 16px;
+    padding: 16px 20px;
+    border-left: 6px solid #F5A524;
+    box-shadow: 0 6px 18px rgba(14, 26, 43, 0.10);
+}
+[data-testid="stMetricLabel"] { color: #5B6B7F; }
+[data-testid="stMetricValue"] { color: #0E1A2B; font-weight: 700; }
+
+.block-container { padding-top: 2rem; }
+</style>
+""", unsafe_allow_html=True)
+
 DIR = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(DIR, "data")
 
