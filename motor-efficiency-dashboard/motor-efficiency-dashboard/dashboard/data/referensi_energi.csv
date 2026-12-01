@@ -1,0 +1,3 @@
+# Referensi: integrasi trapesium pada grid halus RK4 (dt=1e-4 s), dipakai sebagai pembanding
+E_in_J,E_out_J,E_cu_J,E_fric_J,dE_L_J,dE_rot_J,eta_total,residual_neraca_J,dt_ref_s
+1567.4721,1032.4617,373.44311,161.56754,5.8664553e-235,1.1442937e-233,0.6586795,-0.00029429335,0.0001
