@@ -132,6 +132,8 @@ with st.sidebar:
 def hal_overview():
     st.title("MotorEfficiency Dashboard")
     st.markdown("**Sistem Analisis Efisiensi Motor Listrik** · Kontrol & Mekatronika · NRP RPL-18")
+    st.image(os.path.join(DIR, "banner_motor.gif"), use_container_width=True)
+    
     h = hasil_terkini()
     c = st.columns(4)
     c[0].metric("Energi listrik masuk", f"{h.E_in:,.1f} J")
